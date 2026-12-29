@@ -1,0 +1,128 @@
+[
+ {
+  "k": "pawpatrol",
+  "file": "logos/kid_pawpatrol.png",
+  "en": "Paw Patrol",
+  "he": "מפרץ ההרפתקאות",
+  "source": "https://en.wikipedia.org/wiki/File:PAW_Patrol_Logo.png"
+ },
+ {
+  "k": "pokemon",
+  "file": "logos/kid_pokemon.svg",
+  "en": "Pokémon",
+  "he": "פוקימון",
+  "source": "https://commons.wikimedia.org/wiki/File:International_Pok%C3%A9mon_logo.svg"
+ },
+ {
+  "k": "peppapig",
+  "file": "logos/kid_peppapig.svg",
+  "en": "Peppa Pig",
+  "he": "פפה פיג",
+  "source": "https://en.wikipedia.org/wiki/File:Peppa_Pig_logo.svg"
+ },
+ {
+  "k": "bluey",
+  "file": "logos/kid_bluey.png",
+  "en": "Bluey",
+  "he": "בלואי",
+  "source": "https://commons.wikimedia.org/wiki/File:TV_logo_for_Bluey.png"
+ },
+ {
+  "k": "spongebob",
+  "file": "logos/kid_spongebob.svg",
+  "en": "SpongeBob SquarePants",
+  "he": "בובספוג",
+  "source": "https://en.wikipedia.org/wiki/File:SpongeBob_SquarePants_logo_by_Nickelodeon.svg"
+ },
+ {
+  "k": "mickey",
+  "file": "logos/kid_mickey.svg",
+  "en": "Mickey Mouse",
+  "he": "מיקי מאוס",
+  "source": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_head_and_ears.svg"
+ },
+ {
+  "k": "spiderman",
+  "file": "logos/kid_spiderman.png",
+  "en": "Spider-Man",
+  "he": "ספיידרמן",
+  "source": "https://en.wikipedia.org/wiki/File:Marvel_Spider-Man_Title.png"
+ },
+ {
+  "k": "supermario",
+  "file": "logos/kid_supermario.png",
+  "en": "Super Mario",
+  "he": "סופר מריו",
+  "source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Series_Logo.png"
+ },
+ {
+  "k": "minecraft",
+  "file": "logos/kid_minecraft.png",
+  "en": "Minecraft",
+  "he": "מיינקראפט",
+  "source": "https://commons.wikimedia.org/wiki/File:Minecraft_Logo_(higher_quality).png"
+ },
+ {
+  "k": "sonic",
+  "file": "logos/kid_sonic.svg",
+  "en": "Sonic the Hedgehog",
+  "he": "סוניק",
+  "source": "https://commons.wikimedia.org/wiki/File:Sonic_The_Hedgehog.svg"
+ },
+ {
+  "k": "frozen",
+  "file": "logos/kid_frozen.svg",
+  "en": "Frozen",
+  "he": "לשבור את הקרח",
+  "source": "https://en.wikipedia.org/wiki/File:Frozen_logo.svg"
+ },
+ {
+  "k": "toystory",
+  "file": "logos/kid_toystory.svg",
+  "en": "Toy Story",
+  "he": "צעצוע של סיפור",
+  "source": "https://commons.wikimedia.org/wiki/File:Toy_Story_logo.svg"
+ },
+ {
+  "k": "cars",
+  "file": "logos/kid_cars.svg",
+  "en": "Cars",
+  "he": "מכוניות",
+  "source": "https://commons.wikimedia.org/wiki/File:Cars_Logo_Black.svg"
+ },
+ {
+  "k": "batman",
+  "file": "logos/kid_batman.svg",
+  "en": "Batman",
+  "he": "באטמן",
+  "source": "https://commons.wikimedia.org/wiki/File:Batman_symbol.svg"
+ },
+ {
+  "k": "superman",
+  "file": "logos/kid_superman.svg",
+  "en": "Superman",
+  "he": "סופרמן",
+  "source": "https://commons.wikimedia.org/wiki/File:Superman_shield.svg"
+ },
+ {
+  "k": "pjmasks",
+  "file": "logos/kid_pjmasks.png",
+  "en": "PJ Masks",
+  "he": "כוח פיג'מה",
+  "source": "https://en.wikipedia.org/wiki/File:PJ-Masks-logo-2.png"
+ },
+ {
+  "k": "marvel",
+  "file": "logos/kid_marvel.svg",
+  "en": "Marvel",
+  "he": "מארוול",
+  "source": "https://commons.wikimedia.org/wiki/File:Marvel_Logo.svg"
+ },
+ {
+  "k": "tmnt",
+  "file": "logos/kid_tmnt.png",
+  "en": "Teenage Mutant Ninja Turtles",
+  "he": "צבי הנינג'ה",
+  "source": "https://commons.wikimedia.org/wiki/File:Teenage_Mutant_Ninja_Turtles_2022_franchise_logo.png"
+ }
+]
